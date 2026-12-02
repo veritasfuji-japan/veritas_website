@@ -24,6 +24,7 @@ const publicRoutes = [
   "/faq",
   "/reviewers",
   "/benchmark/agentdojo-banking",
+  "/research-media",
   "/contact",
 ];
 
