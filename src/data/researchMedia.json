@@ -9,7 +9,11 @@
       "en": "Independent editorial feature on execution-time authority and the Bind Boundary.",
       "ja": "実行時権限とBind Boundaryを扱う独立編集の特集記事。"
     },
-    "url": "https://portotify.com/signals/en/takeshi-fujishita-veritas-os-authority-at-execution/"
+    "url": "https://portotify.com/signals/en/takeshi-fujishita-veritas-os-authority-at-execution/",
+    "type": {
+      "ja": "独立特集",
+      "en": "Independent feature"
+    }
   },
   {
     "id": "signals-analysis",
@@ -21,19 +25,28 @@
       "en": "Extended analysis of the security–utility trade-off in the project-reported AgentDojo benchmark and execution boundaries.",
       "ja": "プロジェクト報告のAgentDojo評価における安全性と実用性のトレードオフ、実行境界の詳細分析。"
     },
-    "url": "https://portotify.com/signals/en/takeshi-fujishita-veritas-os-authority-at-execution/analysis/"
+    "url": "https://portotify.com/signals/en/takeshi-fujishita-veritas-os-authority-at-execution/analysis/",
+    "type": {
+      "ja": "詳細技術分析",
+      "en": "Extended analysis"
+    },
+    "seriesTitle": "When an AI Agent Is Ready to Act, Is Its Permission Still Valid?"
   },
   {
     "id": "present",
     "category": "featured",
     "publisher": "Present of AI",
     "date": null,
-    "title": "VERITAS OS — Maker Profile",
+    "title": "VERITAS OS",
     "description": {
       "en": "Editorial profile of the project, its public evidence and independent developer.",
       "ja": "製品、公開研究成果、独立開発者を紹介する編集記事。"
     },
-    "url": "https://presentofai.com/makers/veritas-os"
+    "url": "https://presentofai.com/makers/veritas-os",
+    "type": {
+      "ja": "開発者・製品特集",
+      "en": "Maker profile"
+    }
   },
   {
     "id": "rac",
@@ -45,7 +58,11 @@
       "en": "Vela Kuhaendran discusses execution-plane auditing and references VERITAS OS recovery and authorization research.",
       "ja": "Vela Kuhaendranによる実行層監査の記事。VERITAS OSの復旧と認可に関する研究に言及。"
     },
-    "url": "https://racinform.com/ai-agent-audit-execution-plane-governance/"
+    "url": "https://racinform.com/ai-agent-audit-execution-plane-governance/",
+    "type": {
+      "ja": "技術記事",
+      "en": "Technical coverage"
+    }
   },
   {
     "id": "cyber",
@@ -57,7 +74,11 @@
       "en": "Bledar Gjata acknowledges technical discussions with Takeshi Fujishita informing ESS-MAI POC011.",
       "ja": "Bledar GjataがESS-MAI POC011に関連する藤下健志との技術的議論に言及。"
     },
-    "url": "https://cyber.ba/from-besa-to-code-can-an-ai-system-keep-its-word/"
+    "url": "https://cyber.ba/from-besa-to-code-can-an-ai-system-keep-its-word/",
+    "type": {
+      "ja": "研究貢献",
+      "en": "Research contribution"
+    }
   },
   {
     "id": "elendi",
@@ -69,7 +90,11 @@
       "en": "Guest contribution by Takeshi Fujishita (page byline: Nate Lam) on execution governance in life sciences; illustrative applications, not healthcare deployment.",
       "ja": "藤下健志による寄稿（ページ署名：Nate Lam）。ライフサイエンスの実行ガバナンスを扱う。医療導入実績ではない。"
     },
-    "url": "https://elendilabs.com/en/articles/veritas-os-governed-execution-healthcare-ai-takeshi-fujishita-2026"
+    "url": "https://elendilabs.com/en/articles/veritas-os-governed-execution-healthcare-ai-takeshi-fujishita-2026",
+    "type": {
+      "ja": "外部寄稿",
+      "en": "Guest contribution"
+    }
   },
   {
     "id": "armb",
@@ -81,7 +106,16 @@
       "en": "Kiel Green and Takeshi Fujishita · 22 pages · Collaborative working paper on governance evidence and execution authority; direct Layer 3 confirmation in Case 1 only.",
       "ja": "Kiel Green、藤下健志による共同研究（22ページ）。ガバナンス証拠と実行権限を分離し、Layer 3の直接確認はCase 1に限定。"
     },
-    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7709979"
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7709979",
+    "type": {
+      "ja": "共同研究論文",
+      "en": "Collaborative working paper"
+    },
+    "authors": [
+      "Kiel Green",
+      "Takeshi Fujishita"
+    ],
+    "recordId": "7709979"
   },
   {
     "id": "effect",
@@ -93,7 +127,15 @@
       "en": "Takeshi Fujishita · Preprint, version 1.0 · Execution-time authorization, uncertain effects and read-only reconciliation.",
       "ja": "藤下健志によるプレプリント（Version 1.0）。実行時認可、外部実行結果の不確実性、読み取り専用照合。"
     },
-    "url": "https://doi.org/10.5281/zenodo.22844531"
+    "url": "https://doi.org/10.5281/zenodo.22844531",
+    "type": {
+      "ja": "プレプリント",
+      "en": "Preprint"
+    },
+    "authors": [
+      "Takeshi Fujishita"
+    ],
+    "doi": "10.5281/zenodo.22844531"
   },
   {
     "id": "v2",
@@ -108,8 +150,17 @@
     "url": "https://doi.org/10.5281/zenodo.17838349",
     "related": {
       "title": "VERITAS OS v2.0: LLMベースエージェントのための暗号学的監査可能な意思決定オペレーティングシステム",
-      "url": "https://doi.org/10.5281/zenodo.17838456"
-    }
+      "url": "https://doi.org/10.5281/zenodo.17838456",
+      "doi": "10.5281/zenodo.17838456"
+    },
+    "type": {
+      "ja": "基盤研究・プレプリント",
+      "en": "Foundational preprint"
+    },
+    "authors": [
+      "Takeshi Fujishita"
+    ],
+    "doi": "10.5281/zenodo.17838349"
   },
   {
     "id": "patterns",
@@ -121,7 +172,11 @@
       "en": "Public AI safety design patterns.",
       "ja": "公開AI安全設計パターン。"
     },
-    "url": "https://github.com/veritasfuji-japan/ai-safety-patterns"
+    "url": "https://github.com/veritasfuji-japan/ai-safety-patterns",
+    "type": {
+      "ja": "公開研究",
+      "en": "Open research"
+    }
   },
   {
     "id": "benchmark",
@@ -133,7 +188,11 @@
       "en": "Public benchmark research repository.",
       "ja": "公開ベンチマーク研究リポジトリ。"
     },
-    "url": "https://github.com/veritasfuji-japan/rcc-revas-veritas-benchmark"
+    "url": "https://github.com/veritasfuji-japan/rcc-revas-veritas-benchmark",
+    "type": {
+      "ja": "公開研究",
+      "en": "Open research"
+    }
   },
   {
     "id": "os",
@@ -145,6 +204,10 @@
       "en": "Public implementation and technical evidence.",
       "ja": "公開実装と技術証拠。"
     },
-    "url": "https://github.com/veritasfuji-japan/veritas_os"
+    "url": "https://github.com/veritasfuji-japan/veritas_os",
+    "type": {
+      "ja": "公開実装",
+      "en": "Public implementation"
+    }
   }
 ]
