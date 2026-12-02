@@ -21,6 +21,7 @@ test("catalog IDs, types, translations, dates and URLs are valid", () => {
     assert.ok(/^[a-z0-9-]+$/.test(entry.id));
     assert.ok(categories.has(entry.category));
     assert.ok(nonempty(entry.publisher) && nonempty(entry.title));
+    assert.ok(nonempty(entry.titleJa));
     for (const lang of ["ja", "en"]) {
       assert.ok(nonempty(entry.description[lang]));
       assert.ok(nonempty(entry.type[lang]));
@@ -57,6 +58,9 @@ test("initial source records retain their publication boundaries", () => {
   assert.equal(byId.get("elendi").category, "guest");
   assert.equal(byId.get("cyber").category, "contribution");
   assert.deepEqual(byId.get("armb").authors, ["Kiel Green", "Takeshi Fujishita"]);
+  assert.equal(byId.get("armb").pages, 22);
+  assert.equal(byId.get("effect").version, "1.0");
+  assert.equal(byId.get("v2").version, "v2");
   assert.equal(byId.get("effect").doi, "10.5281/zenodo.22844531");
   assert.equal(byId.get("v2").related.doi, "10.5281/zenodo.17838456");
 });

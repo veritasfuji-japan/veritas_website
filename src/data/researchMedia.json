@@ -13,7 +13,8 @@
     "type": {
       "ja": "独立特集",
       "en": "Independent feature"
-    }
+    },
+    "titleJa": "AIエージェントが実行に移るとき、その権限はまだ有効なのか？"
   },
   {
     "id": "signals-analysis",
@@ -30,7 +31,8 @@
       "ja": "詳細技術分析",
       "en": "Extended analysis"
     },
-    "seriesTitle": "When an AI Agent Is Ready to Act, Is Its Permission Still Valid?"
+    "seriesTitle": "When an AI Agent Is Ready to Act, Is Its Permission Still Valid?",
+    "titleJa": "正当な操作を止めず、不正な操作を阻止する"
   },
   {
     "id": "present",
@@ -46,7 +48,8 @@
     "type": {
       "ja": "開発者・製品特集",
       "en": "Maker profile"
-    }
+    },
+    "titleJa": "VERITAS OS"
   },
   {
     "id": "rac",
@@ -62,7 +65,8 @@
     "type": {
       "ja": "技術記事",
       "en": "Technical coverage"
-    }
+    },
+    "titleJa": "有効な認証情報を持つAIエージェントでも、権限なしに実行できてしまうのか？（実行層監査の実態）"
   },
   {
     "id": "cyber",
@@ -78,7 +82,8 @@
     "type": {
       "ja": "研究貢献",
       "en": "Research contribution"
-    }
+    },
+    "titleJa": "Besaからコードへ：AIシステムは約束を守れるか？"
   },
   {
     "id": "elendi",
@@ -94,7 +99,8 @@
     "type": {
       "ja": "外部寄稿",
       "en": "Guest contribution"
-    }
+    },
+    "titleJa": "人間の承認から統制された実行へ：医療AIに欠けている層"
   },
   {
     "id": "armb",
@@ -103,8 +109,8 @@
     "date": "2026-11-21",
     "title": "ARM-B: A Governance-Native Decision Protocol for Regulated AI Systems",
     "description": {
-      "en": "Kiel Green and Takeshi Fujishita · 22 pages · Collaborative working paper on governance evidence and execution authority; direct Layer 3 confirmation in Case 1 only.",
-      "ja": "Kiel Green、藤下健志による共同研究（22ページ）。ガバナンス証拠と実行権限を分離し、Layer 3の直接確認はCase 1に限定。"
+      "en": "Examines governance evidence and execution authority; direct Layer 3 confirmation is limited to Case 1.",
+      "ja": "ガバナンス証拠と実行権限の分離を扱う。Layer 3の直接確認はCase 1に限定。"
     },
     "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7709979",
     "type": {
@@ -115,7 +121,9 @@
       "Kiel Green",
       "Takeshi Fujishita"
     ],
-    "recordId": "7709979"
+    "recordId": "7709979",
+    "titleJa": "ARM-B：規制対象AIシステムのためのガバナンスネイティブな意思決定プロトコル",
+    "pages": 22
   },
   {
     "id": "effect",
@@ -124,8 +132,8 @@
     "date": "2026-09-19",
     "title": "VERITAS OS: From Authorization to Verified External Effect in AI Agent Execution Governance",
     "description": {
-      "en": "Takeshi Fujishita · Preprint, version 1.0 · Execution-time authorization, uncertain effects and read-only reconciliation.",
-      "ja": "藤下健志によるプレプリント（Version 1.0）。実行時認可、外部実行結果の不確実性、読み取り専用照合。"
+      "en": "Examines execution-time authorization, uncertain external effects and read-only reconciliation.",
+      "ja": "実行時認可、外部実行結果の不確実性、読み取り専用照合を扱う。"
     },
     "url": "https://doi.org/10.5281/zenodo.22844531",
     "type": {
@@ -135,7 +143,9 @@
     "authors": [
       "Takeshi Fujishita"
     ],
-    "doi": "10.5281/zenodo.22844531"
+    "doi": "10.5281/zenodo.22844531",
+    "titleJa": "VERITAS OS：AIエージェント実行ガバナンスにおける認可から検証済み外部実行結果まで",
+    "version": "1.0"
   },
   {
     "id": "v2",
@@ -144,8 +154,8 @@
     "date": "2025-12-05",
     "title": "VERITAS OS v2.0: A Multi-Provider, Cryptographically Auditable Decision Operating System for Safe AGI Development",
     "description": {
-      "en": "Takeshi Fujishita · Preprint, version v2 · Historical research on decision pipelines and auditable records.",
-      "ja": "藤下健志によるプレプリント（Version v2）。意思決定パイプラインと監査記録に関する基盤研究。"
+      "en": "Historical research on decision pipelines and cryptographically auditable records.",
+      "ja": "意思決定パイプラインと暗号学的に監査可能な記録に関する基盤研究。"
     },
     "url": "https://doi.org/10.5281/zenodo.17838349",
     "related": {
@@ -160,7 +170,9 @@
     "authors": [
       "Takeshi Fujishita"
     ],
-    "doi": "10.5281/zenodo.17838349"
+    "doi": "10.5281/zenodo.17838349",
+    "titleJa": "VERITAS OS v2.0：安全なAGI開発のためのマルチプロバイダー対応・暗号学的監査可能な意思決定OS",
+    "version": "v2"
   },
   {
     "id": "patterns",
@@ -176,7 +188,8 @@
     "type": {
       "ja": "公開研究",
       "en": "Open research"
-    }
+    },
+    "titleJa": "AI Safety Patterns"
   },
   {
     "id": "benchmark",
@@ -192,7 +205,8 @@
     "type": {
       "ja": "公開研究",
       "en": "Open research"
-    }
+    },
+    "titleJa": "RCC/REVAS × VERITAS"
   },
   {
     "id": "os",
@@ -208,6 +222,7 @@
     "type": {
       "ja": "公開実装",
       "en": "Public implementation"
-    }
+    },
+    "titleJa": "VERITAS OS"
   }
 ]

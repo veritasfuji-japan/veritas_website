@@ -1,3 +1,4 @@
+import VeritasLogo from "../landing/VeritasLogo.jsx";
 import useSiteLanguage from "../hooks/useSiteLanguage.js";
 
 const shellStyles = {
@@ -90,7 +91,7 @@ const resolveText = (value, lang) => {
   return lang === "ja" ? value.ja : value.en;
 };
 
-export default function PageShell({ label, title, subtitle, children, ctas = [] }) {
+export default function PageShell({ label, title, subtitle, children, ctas = [], branded = false }) {
   const [lang, setLang] = useSiteLanguage();
   const t = (ja, en) => (lang === "ja" ? ja : en);
 
@@ -122,7 +123,8 @@ export default function PageShell({ label, title, subtitle, children, ctas = [] 
     <main style={shellStyles}>
       <div style={containerStyles}>
         <header className="page-shell-header" style={headerStyles}>
-          <a href="/" style={{ textDecoration: "none", color: "#15161A", fontFamily: "'Fraunces', 'Times New Roman', serif", fontSize: "1.2rem" }}>
+          <a href="/" style={{ textDecoration: "none", color: "#15161A", fontFamily: "'Fraunces', 'Times New Roman', serif", fontSize: "1.2rem", ...(branded ? { display: "inline-flex", alignItems: "center", gap: "0.45rem" } : {}) }}>
+            {branded && <VeritasLogo size={28} className="" />}
             VERITAS OS
           </a>
           <nav className="page-shell-nav page-shell-nav-desktop" aria-label="Primary" style={navStyles}>
