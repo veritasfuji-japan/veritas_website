@@ -9,6 +9,7 @@ import AmlKycPocConversion from "./landing/AmlKycPocConversion.jsx";
 import ControlFlowSnapshot from "./landing/ControlFlowSnapshot.jsx";
 import ArchitectureOverview from "./landing/ArchitectureOverview.jsx";
 import ReviewEvidenceSnapshot from "./landing/ReviewEvidenceSnapshot.jsx";
+import ResearchMediaPreview from "./landing/ResearchMediaPreview.jsx";
 import RouteGuide from "./landing/RouteGuide.jsx";
 import Idea from "./landing/Idea.jsx";
 import FinalContactCta from "./landing/FinalContactCta.jsx";
@@ -44,6 +45,7 @@ export default function VeritasLanding() {
           <ArchitectureOverview lang={lang} />
           <AmlKycPocConversion lang={lang} />
           <ReviewEvidenceSnapshot lang={lang} />
+          <ResearchMediaPreview lang={lang} />
           <RouteGuide lang={lang} />
           <Idea lang={lang} />
           <NumbersFromClaims lang={lang} />
