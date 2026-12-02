@@ -14,11 +14,15 @@ const sections = [
 function PublicationCard({ entry, t, lang }) {
   return (
     <article className="rm-card">
-      <p className="rm-meta">{entry.publisher}{entry.date && <> · <time dateTime={entry.date}>{entry.date}</time></>}</p>
+      <p className="rm-meta">{entry.publisher} · {entry.type[lang]}{entry.date && <> · <time dateTime={entry.date}>{entry.date}</time></>}</p>
       <h3 lang="en">{entry.title}</h3>
+      {entry.seriesTitle && <p className="rm-meta" lang="en">{entry.seriesTitle}</p>}
+      {entry.authors && <p className="rm-authors">{entry.authors.join(", ")}</p>}
+      {entry.doi && <p className="rm-meta">DOI: {entry.doi}</p>}
+      {entry.recordId && <p className="rm-meta">SSRN ID: {entry.recordId}</p>}
       <p>{entry.description[lang]}</p>
-      <a href={entry.url} target="_blank" rel="noopener noreferrer">{t("原典を読む", "Read original")} <span aria-hidden="true">↗</span></a>
-      {entry.related && <p><a href={entry.related.url} target="_blank" rel="noopener noreferrer" lang="ja">{entry.related.title}</a> · {t("日本語関連資料（Dataset登録）", "Japanese companion record (Dataset)")}</p>}
+      <a href={entry.url} aria-label={`${t("原典を読む", "Read original")}: ${entry.title}`} target="_blank" rel="noopener noreferrer">{t("原典を読む", "Read original")} <span aria-hidden="true">↗</span></a>
+      {entry.related && <p><a href={entry.related.url} target="_blank" rel="noopener noreferrer" lang="ja">{entry.related.title}</a> · {t("日本語関連資料（Dataset登録）", "Japanese companion record (Dataset)")} · DOI: {entry.related.doi}</p>}
     </article>
   );
 }
