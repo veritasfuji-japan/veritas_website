@@ -10,3 +10,5 @@
 .rm-timeline { padding-left: 1.5rem; }
 .rm-timeline li { margin: .8rem 0; }
 .rm-note { border-top: 1px solid #DDD7C5; padding-top: 1rem; color: #4A4D54; font-size: .9rem; }
+
+.rm-authors { font-weight: 600; font-size: .95rem; }
