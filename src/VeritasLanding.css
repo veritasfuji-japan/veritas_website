@@ -2977,3 +2977,11 @@
 .implementation-boundary { border-left: 3px solid #a47126; padding-left: 1rem; margin-top: 1.5rem; }
 .evidenceNumberCardTeaser > p:not(.evidenceNumberValue):not(.evidenceNumberLabel) { font-size: .875rem; line-height: 1.7; }
 @media (max-width: 680px) { .implementation-grid { grid-template-columns: 1fr; } }
+
+/* Keep expanded desktop navigation usable with the research link. */
+@media (min-width: 1024px) {
+  .ve .topbar-inner { grid-template-columns: auto minmax(0, 1fr) auto; gap: clamp(.75rem, 1.5vw, 1.5rem); }
+  .ve .navlinks { flex-wrap: wrap; gap: .15rem .25rem; }
+  .ve .navlink { padding: .3rem .45rem; font-size: .85rem; }
+}
+.ve .research-media-preview-card { overflow-wrap: anywhere; }
