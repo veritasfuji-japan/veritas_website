@@ -27,6 +27,7 @@ const canonicalRoutes = [
   "/faq",
   "/reviewers",
   "/benchmark/agentdojo-banking",
+  "/research-media",
   "/contact",
 ];
 
@@ -468,6 +469,7 @@ runCommand("npm", ["run", "check:claims"]);
 runCommand("npm", ["run", "check:unicode"]);
 runCommand("npm", ["run", "check:fixtures"]);
 runCommand("npm", ["run", "check:route-html"]);
+runCommand("node", ["--test", "tests/research-media.test.mjs"]);
 
 if (findings.length > 0) {
   console.error("Public site integrity check failed.\n");

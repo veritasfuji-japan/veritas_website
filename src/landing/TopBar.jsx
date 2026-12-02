@@ -12,6 +12,7 @@ export default function TopBar({ lang, setLang, menuOpen, setMenuOpen }) {
     ["/glossary", t("用語集", "Glossary")],
     ["/faq", "FAQ"],
     ["/reviewers", t("レビュアー", "Reviewers")],
+    ["/research-media", t("研究・メディア", "Research & Media")],
     ["/contact", t("お問い合わせ", "Contact")],
   ];
   return (

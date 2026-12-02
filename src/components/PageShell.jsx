@@ -111,6 +111,7 @@ export default function PageShell({ label, title, subtitle, children, ctas = [] 
     { label: t("用語集", "Glossary"), href: "/glossary" },
     { label: "FAQ", href: "/faq" },
     { label: t("レビュアー", "Reviewers"), href: "/reviewers" },
+    { label: t("研究・メディア", "Research & Media"), href: "/research-media" },
     { label: t("お問い合わせ", "Contact"), href: "/contact" },
   ];
   const navigationItems = [...coreNavigationItems, ...secondaryNavigationItems];

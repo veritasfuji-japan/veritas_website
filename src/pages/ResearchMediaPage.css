@@ -1,0 +1,14 @@
+.rm-page { margin-top: 2rem; }
+.rm-section { margin: 2.5rem 0; }
+.rm-section h2 { font-family: 'Fraunces', Georgia, serif; font-size: clamp(1.4rem, 2.5vw, 2rem); margin-bottom: 1rem; }
+.rm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1rem; }
+.rm-card { background: #FAF6EB; border: 1px solid #DDD7C5; border-radius: 14px; padding: 1.2rem; overflow-wrap: anywhere; }
+.rm-card h3 { font-family: 'Fraunces', Georgia, serif; font-size: 1.25rem; line-height: 1.4; margin: .5rem 0; }
+.rm-meta { color: #5A5C62; font-size: .82rem; letter-spacing: .025em; }
+.rm-card a, .rm-page a { color: #165A57; text-decoration: underline; text-underline-offset: .2em; }
+.rm-card a:focus-visible { outline: 2px solid #165A57; outline-offset: 3px; }
+.rm-timeline { padding-left: 1.5rem; }
+.rm-timeline li { margin: .8rem 0; }
+.rm-note { border-top: 1px solid #DDD7C5; padding-top: 1rem; color: #4A4D54; font-size: .9rem; }
+
+.rm-authors { font-weight: 600; font-size: .95rem; }
