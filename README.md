@@ -57,6 +57,7 @@ Production URL:
 - `/faq` — Frequently asked questions and safe evaluation guidance
 - `/reviewers` — External reviewer entrypoint
 - `/benchmark/agentdojo-banking` — Bounded candidate-level benchmark evidence (not production validation)
+- `/research-media` — Public research publications, editorial coverage and research contributions
 - `/contact` — Email inquiry page for PoC evaluation and external review
 
 Social preview image:
