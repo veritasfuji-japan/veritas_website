@@ -23,6 +23,7 @@ export default function FooterArea({ lang }) {
     ] },
     { h: t("学術・連絡", "Academic & Contact"), links: [
       [t("研究・メディア掲載", "Research & Media"), "/research-media"],
+      [t("実行ガバナンス論文", "Execution governance paper"), "https://doi.org/10.5281/zenodo.22844531", true],
       ["Zenodo (EN)", "https://doi.org/10.5281/zenodo.17838349", true],
       ["Zenodo (JP)", "https://doi.org/10.5281/zenodo.17838456", true],
       ["LinkedIn", "https://www.linkedin.com/in/takeshi-fujishita-279709392", true],
