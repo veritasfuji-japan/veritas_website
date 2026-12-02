@@ -9,6 +9,7 @@ import GlossaryPage from "./pages/GlossaryPage.jsx";
 import HowItWorksPage from "./pages/HowItWorksPage.jsx";
 import FaqPage from "./pages/FaqPage.jsx";
 import AgentDojoBenchmarkPage from "./pages/AgentDojoBenchmarkPage.jsx";
+import ResearchMediaPage from "./pages/ResearchMediaPage.jsx";
 import useRouteMeta from "./hooks/useRouteMeta.js";
 
 const routes = {
@@ -23,6 +24,7 @@ const routes = {
   "/benchmark/agentdojo-banking": AgentDojoBenchmarkPage,
   "/reviewer": ReviewersPage,
   "/reviewers": ReviewersPage,
+  "/research-media": ResearchMediaPage,
   "/contact": ContactPage,
 };
 
