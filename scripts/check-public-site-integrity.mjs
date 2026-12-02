@@ -27,6 +27,7 @@ const canonicalRoutes = [
   "/faq",
   "/reviewers",
   "/benchmark/agentdojo-banking",
+  "/research-media",
   "/contact",
 ];
 
