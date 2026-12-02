@@ -1,5 +1,12 @@
 const routeMetadata = [
   {
+    path: "/research-media",
+    jaTitle: "VERITAS OS — 研究成果とメディア掲載",
+    enTitle: "VERITAS OS — Research & Media",
+    jaDescription: "VERITAS OSの公開論文、外部メディア掲載、寄稿、共同研究と公開研究リソース。",
+    enDescription: "Public research papers, editorial coverage, guest contributions and collaborative research on VERITAS OS.",
+  },
+  {
     path: "/",
     jaTitle: "VERITAS OS — AIエージェントのための判断ガバナンス",
     enTitle: "VERITAS OS — Decision Governance for AI Agents",
