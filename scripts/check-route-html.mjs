@@ -16,6 +16,7 @@ const routeFiles = [
   "faq/index.html",
   "reviewers/index.html",
   "benchmark/agentdojo-banking/index.html",
+  "research-media/index.html",
   "contact/index.html",
 ];
 
