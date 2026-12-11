@@ -18,6 +18,7 @@ const milestones = [
   ["2026-09-19", "実行ガバナンスと外部実行結果", "Execution governance and external effects"],
   ["2026-11-21", "ARM-B共同研究", "ARM-B collaborative research"],
   ["2026-11-22", "外部メディア掲載・研究貢献", "External media coverage and research contributions"],
+  ["2026-12-12", "境界付き実行統治（第3研究論文）", "Bounded execution governance (third VERITAS OS paper)"],
 ];
 
 function linkLabel(entry, t) {
