@@ -103,6 +103,28 @@
     "titleJa": "人間の承認から統制された実行へ：医療AIに欠けている層"
   },
   {
+    "id": "bounded-execution-governance",
+    "category": "paper",
+    "publisher": "Zenodo",
+    "date": "2026-12-12",
+    "title": "VERITAS OS: Bounded Execution Governance for AI Agents — An Evidence-Driven Architecture for Authority, External Effects, and Trust-Safe Recovery",
+    "description": {
+      "en": "Bilingual technical preprint presenting 18 scoped assurance properties and CI evidence for execution-time authorization, provider-conditional enforcement, external effects and trust-safe recovery. Includes 11 original CI archives and selected results from four others; no universal safety, independent experimental replication or production certification is claimed.",
+      "ja": "実行時認可、Providerの保証能力を条件とする実行統治、外部効果、信頼を維持した復旧について18項目の保証定義とCI証拠を示す日英技術プレプリント。CI原本11件と追加4件の結果抜粋を収録。普遍的安全性、独立実験再現、本番認証は主張しない。"
+    },
+    "url": "https://doi.org/10.5281/zenodo.25096991",
+    "type": {
+      "ja": "技術プレプリント（日英）",
+      "en": "Technical preprint (EN/JA)"
+    },
+    "authors": [
+      "Takeshi Fujishita"
+    ],
+    "doi": "10.5281/zenodo.25096991",
+    "titleJa": "VERITAS OS：AIエージェントの境界付き実行統治 — 実行権限、外部効果、信頼を維持した復旧のための証拠駆動型アーキテクチャ",
+    "version": "1.0"
+  },
+  {
     "id": "armb",
     "category": "paper",
     "publisher": "SSRN",
